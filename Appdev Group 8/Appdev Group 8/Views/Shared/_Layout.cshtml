@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Lost&Logged</title>
+    <title>@ViewData["Title"] - Iskoli</title>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
@@ -15,7 +15,7 @@
             <div class="container">
                 <a asp-action="Index" asp-controller="Home" class="navbar-brand d-flex align-items-center" style="font-size: 1.75rem; font-weight: 600; color: #FFFFFF; text-decoration: none;">
                     <img src="~/images/clipboard-pencil-svgrepo-com.svg" alt="Logo" style="height: 32px; width: 32px; margin-right: 0.5rem; filter: brightness(0) invert(1);" />
-                    Lost&Logged
+                    Iskoli
                 </a>
                 <div>
                     @if (ViewData["Title"] != "Login" && ViewData["Title"] != "Sign Up")
@@ -38,11 +38,10 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start mb-md-0">
-                    <h6 class="fw-bold mb-1">Group 8 | Mula Sayo, Para Sa Bayan</h6>
+                    <h6 class="fw-bold mb-1">Mula Sayo, Para Sa Bayan</h6>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    <p class="mb-1 small">© @DateTime.Now.Year Lost&Logged • AppDev Final Project</p>
-                   
+                    <p class="mb-1 small">© @DateTime.Now.Year Iskoli</p>
                 </div>
             </div>
         </div>

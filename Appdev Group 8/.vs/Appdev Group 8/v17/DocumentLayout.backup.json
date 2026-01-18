@@ -96,45 +96,6 @@
           "SelectedChildIndex": 8,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Appdev Group 8\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAADcAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T13:46:41.712Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SignUp.cshtml",
-              "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\SignUp.cshtml",
-              "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Home\\SignUp.cshtml",
-              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\SignUp.cshtml",
-              "RelativeToolTip": "Appdev Group 8\\Views\\Home\\SignUp.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAD0AAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T13:46:59.763Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T12:48:06.877Z",
-              "EditorCaption": ""
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
@@ -148,6 +109,42 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Appdev Group 8\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:46:41.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Home\\SignUp.cshtml",
+              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Home\\SignUp.cshtml",
+              "RelativeToolTip": "Appdev Group 8\\Views\\Home\\SignUp.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAD0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T13:46:59.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Appdev Group 8\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T12:48:06.877Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ItemsController.cs",
               "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Controllers\\ItemsController.cs",
@@ -156,8 +153,7 @@
               "RelativeToolTip": "Appdev Group 8\\Controllers\\ItemsController.cs",
               "ViewState": "AgIAAJsBAAAAAAAAAAAiwIQBAACJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T19:59:41.937Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T19:59:41.937Z"
             },
             {
               "$type": "Document",
@@ -169,8 +165,7 @@
               "RelativeToolTip": "Appdev Group 8\\Program.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAAEoAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T02:06:48.305Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T02:06:48.305Z"
             },
             {
               "$type": "Document",
@@ -178,9 +173,9 @@
               "Title": "ClaimReports.cshtml",
               "DocumentMoniker": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Admin\\ClaimReports.cshtml",
               "RelativeDocumentMoniker": "Appdev Group 8\\Views\\Admin\\ClaimReports.cshtml",
-              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Admin\\ClaimReports.cshtml*",
-              "RelativeToolTip": "Appdev Group 8\\Views\\Admin\\ClaimReports.cshtml*",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAYwCYAAAAlAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\MarkAnthonyPMadelo\\source\\repos\\appdev-project\\Appdev Group 8\\Appdev Group 8\\Views\\Admin\\ClaimReports.cshtml",
+              "RelativeToolTip": "Appdev Group 8\\Views\\Admin\\ClaimReports.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-15T21:01:26.201Z",
               "EditorCaption": ""
@@ -195,8 +190,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Items\\Dashboard.cshtml",
               "ViewState": "AgIAABUAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T10:21:59.543Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T10:21:59.543Z"
             },
             {
               "$type": "Document",
@@ -208,8 +202,7 @@
               "RelativeToolTip": "Appdev Group 8\\Controllers\\AdminController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAM8AAACVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T21:02:35.5Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T21:02:35.5Z"
             },
             {
               "$type": "Document",
@@ -221,8 +214,7 @@
               "RelativeToolTip": "Appdev Group 8\\Models\\CLaim.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAgwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T21:32:35.009Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T21:32:35.009Z"
             },
             {
               "$type": "Document",
@@ -234,8 +226,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Items\\ViewItems.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-15T20:03:53.101Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T20:03:53.101Z"
             },
             {
               "$type": "Document",
@@ -247,8 +238,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Items\\ReportItem.cshtml",
               "ViewState": "AgIAABUAAAAAAAAAAAAAADcAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T11:06:21.159Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T11:06:21.159Z"
             },
             {
               "$type": "Document",
@@ -260,8 +250,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Items\\MyReports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-15T21:17:40.291Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T21:17:40.291Z"
             },
             {
               "$type": "Document",
@@ -273,8 +262,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Admin\\AdminDashboard.cshtml",
               "ViewState": "AgIAAFcAAAAAAAAAAAAAAHUAAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-15T21:01:20.98Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T21:01:20.98Z"
             },
             {
               "$type": "Document",
@@ -286,8 +274,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Items\\FindMatches.cshtml",
               "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T00:40:08.368Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T00:40:08.368Z"
             },
             {
               "$type": "Document",
@@ -299,8 +286,7 @@
               "RelativeToolTip": "Appdev Group 8\\Views\\Admin\\ViewUsers.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-15T21:01:28.716Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T21:01:28.716Z"
             },
             {
               "$type": "Document",
@@ -312,8 +298,7 @@
               "RelativeToolTip": "Appdev Group 8\\Migrations\\20260116100615_UpdatedClaimModel.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T10:06:16.164Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T10:06:16.164Z"
             },
             {
               "$type": "Document",
